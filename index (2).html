@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="岳家心的個人履歷，包含個人簡介、學歷、工作與實習經歷，以及證照與語言能力。">
+  <title>岳家心｜個人履歷</title>
+  <style>
+    :root{--navy:#18324b;--blue:#286a9b;--pale:#edf4f8;--ink:#263442;--muted:#687987;--line:#dce5eb}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:#f4f7f9;color:var(--ink);font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;line-height:1.8}
+    .hero{background:linear-gradient(135deg,#18324b,#286a9b);color:#fff;padding:62px 22px}
+    .wrap{max-width:920px;margin:auto}
+    .eyebrow{font-size:.86rem;letter-spacing:.18em;opacity:.82}
+    h1{font-size:clamp(2.2rem,6vw,3.3rem);line-height:1.25;margin:10px 0}
+    .hero p{margin:0;font-size:1.1rem;opacity:.92}
+    nav{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:3}
+    nav .wrap{display:flex;gap:22px;flex-wrap:wrap;padding:13px 20px}
+    nav a{color:var(--navy);font-weight:600;text-decoration:none}
+    nav a:hover{text-decoration:underline}
+    main{padding:30px 20px 56px}
+    section{background:#fff;border:1px solid var(--line);border-radius:16px;padding:27px;margin-bottom:22px;box-shadow:0 5px 18px #18324b0a}
+    h2{font-size:1.4rem;color:var(--navy);margin:0 0 18px}
+    h2:after{content:"";display:block;width:48px;height:3px;background:var(--blue);border-radius:3px;margin-top:9px}
+    .intro{font-size:1.05rem;margin:0}
+    .timeline{display:grid;gap:15px}
+    .item{display:grid;grid-template-columns:160px 1fr;gap:18px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+    .item:last-child{border:0;padding-bottom:0}
+    .date{font-weight:700;color:var(--blue)}
+    .item strong{color:var(--navy)}
+    .tags{display:flex;flex-wrap:wrap;gap:10px}
+    .tag{background:var(--pale);color:var(--navy);border-radius:999px;padding:7px 14px}
+    .privacy{font-size:.9rem;color:var(--muted);margin:14px 0 0}
+    footer{text-align:center;color:var(--muted);font-size:.9rem;padding:0 20px 30px}
+    @media(max-width:600px){.hero{padding:48px 20px}.item{grid-template-columns:1fr;gap:2px}section{padding:22px 18px}nav .wrap{gap:12px}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="eyebrow">PERSONAL PROFILE</div>
+      <h1>岳家心</h1>
+      <p>個人履歷</p>
+    </div>
+  </header>
+  <nav aria-label="頁面導覽">
+    <div class="wrap">
+      <a href="#about">個人簡介</a>
+      <a href="#education">學歷</a>
+      <a href="#experience">工作與實習</a>
+      <a href="#certificates">證照與語言</a>
+    </div>
+  </nav>
+  <main class="wrap">
+    <section id="about">
+      <h2>個人簡介</h2>
+      <p class="intro">具幼教、餐飲、物流與零售等工作及實習經驗；曾就讀商業經營管理科，目前就讀龍華科技大學工業管理科系。</p>
+      <p class="privacy">公開網頁版本未顯示出生日期、電話及電子郵件，以降低個人聯絡資料被公開的風險。</p>
+    </section>
+    <section id="education">
+      <h2>學歷</h2>
+      <div class="timeline">
+        <div class="item"><div class="date">2026/09－至今</div><div><strong>龍華科技大學</strong><br>工業管理科系，在學</div></div>
+        <div class="item"><div class="date">2023－2026/06</div><div><strong>中山高級工商職業學校</strong><br>商業經營管理科，2026 年 6 月高中畢業</div></div>
+        <div class="item"><div class="date">2021</div><div><strong>緬甸高中畢業</strong></div></div>
+      </div>
+    </section>
+    <section id="experience">
+      <h2>工作與實習經歷</h2>
+      <div class="timeline">
+        <div class="item"><div class="date">2026/07－至今</div><div><strong>遠雄航空自由貿易港區</strong><br>實習</div></div>
+        <div class="item"><div class="date">2024/03－2026/06</div><div><strong>全聯福利中心</strong><br>工讀</div></div>
+        <div class="item"><div class="date">2023/12－2026/06</div><div><strong>馬士基物流公司</strong><br>實習</div></div>
+        <div class="item"><div class="date">2023/09－11</div><div><strong>鄧師傅功夫菜美術館店</strong><br>工讀</div></div>
+        <div class="item"><div class="date">2022</div><div><strong>私立幼兒園</strong><br>教師</div></div>
+      </div>
+    </section>
+    <section id="certificates">
+      <h2>證照與語言</h2>
+      <div class="tags">
+        <span class="tag">2025｜華語文能力測驗 B1 級</span>
+        <span class="tag">2025｜門市服務丙級證照</span>
+        <span class="tag">2025｜電腦軟體應用丙級證照</span>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 岳家心｜個人履歷</footer>
+</body>
+</html>
